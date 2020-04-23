@@ -84,4 +84,4 @@ Once the required parts are printed, this is the basic assembly process (refer t
 ![figs/d1-f6.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d1-f6.png)
 ![figs/d1-f7.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d1-f7.png)
 
-<a href="https://github.com/nasa-jpl/COVID-19-respirators#jpl-covid-19-respirators"><img src="https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/etc/1024px-Go-top.svg.png" width="40" height="40"/>Return to Top</a>
+<a href="https://github.com/nasa-jpl/COVID-19-respirators#1-design-1-jpl-performance-respirator"><img src="https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/etc/1024px-Go-top.svg.png" width="40" height="40"/>Return to Top</a>
