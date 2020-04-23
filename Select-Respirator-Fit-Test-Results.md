@@ -5,3 +5,4 @@ The test results document describes the performance of the respirators in the JP
  ![figs/d4-f4.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d4-f4.png)
 
 
+<a href="#9-acknowledgements"><img src="https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/etc/1024px-Go-top.svg.png" width="40" height="40"/>Return to Top</a>
