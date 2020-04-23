@@ -44,5 +44,5 @@ Cartridge assembly follows the same process as the 3M compatible cartridge. A co
  3. Attach cover and fixture in place with four #6 flat head screws.
   ![figs/d4-f3.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d4-f3.png)
 
-<a href="https://github.com/nasa-jpl/COVID-19-respirators#4-design-4-custom-filters-to-fit-the-respirators"><img src="https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/etc/1024px-Go-top.svg.png" width="40" height="40"/>Return to Top</a>
+<a href="#4-design-4-custom-filters-to-fit-the-respirators"><img src="https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/etc/1024px-Go-top.svg.png" width="40" height="40"/>Return to Top</a>
 
