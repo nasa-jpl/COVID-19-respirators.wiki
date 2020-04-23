@@ -5,4 +5,4 @@ There are many resources for learning how to properly fit and test your respirat
  * https://www.youtube.com/watch?v=DzIDhYGnDIM
  * https://www.worksitemed.com/niosh-explains-respirator-seal-checks/
  
- <a href="#jpl-covid-19-respirators"><img src="https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/etc/1024px-Go-top.svg.png" width="40" height="40"/>Return to Top</a>
+ <a href="#7-other-resources"><img src="https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/etc/1024px-Go-top.svg.png" width="40" height="40"/>Return to Top</a>
