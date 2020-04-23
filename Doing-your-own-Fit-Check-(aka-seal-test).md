@@ -10,4 +10,4 @@ Negative pressure seal checks are typically conducted on particulate respirators
 
  1. [CDC NIOSH](https://www.cdc.gov/niosh/docs/2018-130/pdfs/2018-130.pdf)
  
- <a href="https://github.com/nasa-jpl/COVID-19-respirators#jpl-covid-19-respirators"><img src="https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/etc/1024px-Go-top.svg.png" width="40" height="40"/>Return to Top</a>
+ <a href="#6-doing-your-own-fit-check-aka-seal-test"><img src="https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/etc/1024px-Go-top.svg.png" width="40" height="40"/>Return to Top</a>
