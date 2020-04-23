@@ -1,0 +1,161 @@
+# 3. Design 3: JPL Conforming Respirators
+## Overview:
+<a href="https://github.com/nasa-jpl/COVID-19-respirators/tree/master/stl/design3-conforming/"><img src="figs/etc/download.png" width="40" height="40"/>Download STL files</a><br/>
+Using more advanced printing material and multiple extruder nozzle size options this design is focused on conforming to a wide range of faces and accelerated printing. This means fewer sizes are needed to comfortably seal to the range of human face dimensions.
+  ![figs/d3-f11.png](figs/d3-f1.png)
+
+This comes in two styles, Fast Vase and Low Profile Vase variations shown above. Each of these can use a single or double filter adapter shown below. Depending on size these prints range from 30 minutes with a 1.2 mm nozzle and up to 4.5 hours with a traditional 0.4 mm nozzle.
+### Fast Vase Print Single Filter:
+  ![figs/d3-f12.png](figs/d3-f2.png)
+
+### Low Profile Vase Single Filter Variation:
+  ![figs/d3-f3.png](figs/d3-f3.png)
+
+### Low Profile Dual Filter:
+  ![figs/d3-f4.png](figs/d3-f4.png)
+  
+## Tools Required
+ * FDM 3D Printer (direct drive preferred, larger nozzle size preferred)
+ * Scissors / Small cutters
+
+## Materials Required
+  * Facial Interface: 3D printer filament (Ninjatek Cheetah TPU, Polymaker Polyflex, Matterhackers Pro TPU)
+  * Adapter: 3 D printer filament (PETG, PLA or ABS or other rigid filament.)
+  * Straps: 3⁄8”-1⁄2” Elastic Bands (sewing elastic, rubber bands or string can also be used)
+  * Component seals: Contact solid grip shelf liner, dense foam or rubber sheet.
+
+## Bill of Materials
+| Component|Qty|Manufacturing method|
+|---|---|---|
+|Facial Interface |1|3D printed|
+|Cartridge Adapter|1|3D printed|
+|Seals|1-2|Hand-cut|
+|Straps|1|Hand-cut|
+
+## Directions:
+  1. If using existing files measure your menton-sellion (m) length. If you would like to design a custom fit take the measurements to fill in the table below.
+  <table>
+  <tr>
+    <td colspan="4">Choose units (mm preferred)</td>
+  </tr>
+  <tr>
+   <td>Measurements</td>
+   <td>&nbsp;</td>
+   <td>&nbsp;</td>
+   <td>&nbsp;</td>
+  </tr>
+  <tr>
+   <td>Nasal Contour</td>
+   <td>&nbsp;</td>
+   <td>&nbsp;</td>
+   <td>&nbsp;</td>
+  </tr>
+  <tr>
+   <td>Menton-sellion length(m)</td>
+   <td>&nbsp;</td>
+   <td>&nbsp;</td>
+   <td>&nbsp;</td>
+  </tr>
+  <tr>
+   <td>Bigonial breadth(n)</td>
+   <td>&nbsp;</td>
+   <td>&nbsp;</td>
+   <td>&nbsp;</td>
+  </tr>
+</table>
+
+2. Choose STL based off of menton-sellion length:
+ <table>
+  <tr>
+    <td>Size</td>
+    <td>STL</td>
+  </tr>
+  <tr>
+   <td>10-12 cm</td>
+   <td>Invert M.stl</td>
+  </tr>
+  <tr>
+   <td>9-10cm</td>
+   <td>Invert S.stl</td>
+  </tr>
+  <tr>
+   <td>12-13 cm</td>
+   <td>Invert L.stl</td>
+  </tr>
+ </table>
+  
+Or modify cad appropriately:
+![figs/d3-f5.png](figs/d3-f5.png)
+
+3. 3D Print respirator
+To avoid layer gaps and stringing it is recommended that you print a single housing with no other parts on the printer bed. Recommended print settings; 5 perimeters,5 top and 5 bottom layers @ 0.20mm layer height with a .040mm nozzle. If available use “Extra perimeters if needed”,”Cross perimeter avoidance”,”Thin wall detection” on slicer application. Then follow filament manufacturer guidelines for material print setting. Faster print times may be achieved with a larger nozzle but this design and settings are intended for most common 3D printer configuration.
+For ease of printing here are the print profiles for Cheetah TPU filament on the TAZ 6 with Moarstruder and the Prusa. More profiles and materials to come.
+
+<table>
+   <tr>
+    <td>Printer</td>
+    <td>Nozzle Size</td>
+    <td>Material</td>
+    <td>Profile File Name</td>
+    <td>Comments</td>
+ </tr>
+ <tr>
+  <td>Taz 6</td>
+  <td>1.2</td>
+  <td>Cheetah</td>
+  <td>Cheetah Moar Vase Profile.curaprofile</td>
+  <td>In special modes click spiralize outer contour</td>
+ </tr>
+ <tr>
+  <td>Taz 6</td>
+  <td>1.2</td>
+  <td>Matterhackers Pro TPU</td>
+  <td>Pro TPU Moar Vase Profile.curaprofile</td>
+  <td>In special modes click spiralize outer contour. Use Tune on the printer and increase Flow to 120 at beginning of print</td>
+ </tr>
+ <tr>
+  <td>Prusa</td>
+  <td>0.4</td>
+  <td>Cheetah</td>
+  <td>Cheetah - TPU.ini</td>
+ </tr>
+ <tr>
+  <td>Prusa</td>
+  <td>0.8</td>
+  <td>Cheetah</td>
+  <td>Cheetah 0.8 - TPU.ini</td>
+ </tr>
+</table>
+
+4. 3D Print cartridge adapter and accessories
+
+<table>
+ <tr>
+  <td>STL</td>
+  <td>QTY</td>
+  <td>File Name</td>
+ </tr>
+ <tr>
+  <td>Single Cartridge Adapter</td>
+  <td>1x</td>
+  <td>Low Profile Filter Adapter</td>
+ </tr>
+ <tr>
+  <td>Double Cartridge Adaptor</td>
+  <td>1x</td>
+  <td>Wide Double Filter Adaptor 3.stl</td>
+</table>
+
+These can be printed out of your favorite rigid filament.
+
+5. Cut seals and headbands
+Cut circular seals for your adaptor as shown: Foam or shelf liner material works well as a seal.
+![figs/d3-f6.png](figs/d3-f6.png)
+
+Cut sewing elastic and tie as shown:
+![figs/d3-f7.png](figs/d3-f7.png)
+
+6. Assemble pieces and test
+![figs/d3-f8.png](figs/d3-f8.png)
+
+<a href="https://github.com/nasa-jpl/COVID-19-respirators#jpl-covid-19-respirators"><img src="figs/etc/1024px-Go-top.svg.png" width="40" height="40"/>Return to Top</a>
