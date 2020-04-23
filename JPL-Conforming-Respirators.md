@@ -1,18 +1,18 @@
 # 3. Design 3: JPL Conforming Respirators
 ## Overview:
-<a href="https://github.com/nasa-jpl/COVID-19-respirators/tree/master/stl/design3-conforming/"><img src="figs/etc/download.png" width="40" height="40"/>Download STL files</a><br/>
+<a href="https://github.com/nasa-jpl/COVID-19-respirators/tree/master/stl/design3-conforming/"><img src="https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/etc/download.png" width="40" height="40"/>Download STL files</a><br/>
 Using more advanced printing material and multiple extruder nozzle size options this design is focused on conforming to a wide range of faces and accelerated printing. This means fewer sizes are needed to comfortably seal to the range of human face dimensions.
-  ![figs/d3-f11.png](figs/d3-f1.png)
+  ![figs/d3-f11.png](figs/https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/d3-f1.png)
 
 This comes in two styles, Fast Vase and Low Profile Vase variations shown above. Each of these can use a single or double filter adapter shown below. Depending on size these prints range from 30 minutes with a 1.2 mm nozzle and up to 4.5 hours with a traditional 0.4 mm nozzle.
 ### Fast Vase Print Single Filter:
-  ![figs/d3-f12.png](figs/d3-f2.png)
+  ![figs/d3-f12.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d3-f2.png)
 
 ### Low Profile Vase Single Filter Variation:
-  ![figs/d3-f3.png](figs/d3-f3.png)
+  ![figs/d3-f3.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d3-f3.png)
 
 ### Low Profile Dual Filter:
-  ![figs/d3-f4.png](figs/d3-f4.png)
+  ![figs/d3-f4.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d3-f4.png)
   
 ## Tools Required
  * FDM 3D Printer (direct drive preferred, larger nozzle size preferred)
@@ -85,7 +85,7 @@ This comes in two styles, Fast Vase and Low Profile Vase variations shown above.
  </table>
   
 Or modify cad appropriately:
-![figs/d3-f5.png](figs/d3-f5.png)
+![figs/d3-f5.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d3-f5.png)
 
 3. 3D Print respirator
 To avoid layer gaps and stringing it is recommended that you print a single housing with no other parts on the printer bed. Recommended print settings; 5 perimeters,5 top and 5 bottom layers @ 0.20mm layer height with a .040mm nozzle. If available use “Extra perimeters if needed”,”Cross perimeter avoidance”,”Thin wall detection” on slicer application. Then follow filament manufacturer guidelines for material print setting. Faster print times may be achieved with a larger nozzle but this design and settings are intended for most common 3D printer configuration.
@@ -150,12 +150,12 @@ These can be printed out of your favorite rigid filament.
 
 5. Cut seals and headbands
 Cut circular seals for your adaptor as shown: Foam or shelf liner material works well as a seal.
-![figs/d3-f6.png](figs/d3-f6.png)
+![figs/d3-f6.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d3-f6.png)
 
 Cut sewing elastic and tie as shown:
-![figs/d3-f7.png](figs/d3-f7.png)
+![figs/d3-f7.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d3-f7.png)
 
 6. Assemble pieces and test
-![figs/d3-f8.png](figs/d3-f8.png)
+![figs/d3-f8.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d3-f8.png)
 
-<a href="https://github.com/nasa-jpl/COVID-19-respirators#jpl-covid-19-respirators"><img src="figs/etc/1024px-Go-top.svg.png" width="40" height="40"/>Return to Top</a>
+<a href="https://github.com/nasa-jpl/COVID-19-respirators#3-design-3-jpl-conforming-respirators"><img src="https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/etc/1024px-Go-top.svg.png" width="40" height="40"/>Return to Top</a>
