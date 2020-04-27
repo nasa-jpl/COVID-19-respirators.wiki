@@ -159,4 +159,4 @@ Cut sewing elastic and tie as shown:
 6. Assemble pieces and test
 ![figs/d3-f8.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d3-f8.png)
 
-<a href="https://github.com/nasa-jpl/COVID-19-respirators#3-design-3-jpl-conforming-respirators"><img src="https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/etc/1024px-Go-top.svg.png" width="40" height="40"/>Return to Top</a>
+<a href="#3-design-3-jpl-conforming-respirators"><img src="https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/etc/1024px-Go-top.svg.png" width="40" height="40"/>Return to Top</a>
