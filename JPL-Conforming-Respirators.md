@@ -1,8 +1,8 @@
 # 3. Design 3: JPL Conforming Respirators
 ## Overview:
 <a href="https://github.com/nasa-jpl/COVID-19-respirators/tree/master/stl/design3-conforming/"><img src="https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/etc/download.png" width="40" height="40"/>Download STL files</a><br/>
-Using more advanced printing material and multiple extruder nozzle size options this design is focused on conforming to a wide range of faces and accelerated printing. This means fewer sizes are needed to comfortably seal to the range of human face dimensions.
-  ![figs/d3-f11.png](figs/https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/d3-f1.png)
+Using flexible filament this design is focused on conforming to a wide range of faces and fast printing. This means fewer sizes are needed to comfortably seal to the range of human face dimensions.
+  ![figs/d3-f1.png](figs/https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/d3-f1.png)
 
 This comes in two styles, Fast Vase and Low Profile Vase variations shown above. Each of these can use a single or double filter adapter shown below. Depending on size these prints range from 30 minutes with a 1.2 mm nozzle and up to 4.5 hours with a traditional 0.4 mm nozzle.
 ### Fast Vase Print Single Filter:
@@ -33,7 +33,7 @@ This comes in two styles, Fast Vase and Low Profile Vase variations shown above.
 |Straps|1|Hand-cut|
 
 ## Directions:
-  1. If using existing files measure your menton-sellion (m) length. If you would like to design a custom fit take the measurements to fill in the table below.
+  1. If using existing files measure your menton-sellion (m) length. If you would like to design a custom fit take the measurements of your face per the illustration and fill in the table below.
   <table>
   <tr>
     <td colspan="4">Choose units (mm preferred)</td>
@@ -64,21 +64,21 @@ This comes in two styles, Fast Vase and Low Profile Vase variations shown above.
   </tr>
 </table>
 
-2. Choose STL based off of menton-sellion length:
+2. Choose an existing STL based off of menton-sellion length:
  <table>
   <tr>
     <td>Size</td>
     <td>STL</td>
   </tr>
-  <tr>
-   <td>10-12 cm</td>
-   <td>Invert M.stl</td>
-  </tr>
-  <tr>
+ <tr>
    <td>9-10cm</td>
    <td>Invert S.stl</td>
   </tr>
   <tr>
+   <td>10-12 cm</td>
+   <td>Invert M.stl</td>
+  </tr>
+   <tr>
    <td>12-13 cm</td>
    <td>Invert L.stl</td>
   </tr>
@@ -88,7 +88,8 @@ Or modify cad appropriately:
 ![figs/d3-f5.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d3-f5.png)
 
 3. 3D Print respirator
-To avoid layer gaps and stringing it is recommended that you print a single housing with no other parts on the printer bed. Recommended print settings; 5 perimeters,5 top and 5 bottom layers @ 0.20mm layer height with a .040mm nozzle. If available use “Extra perimeters if needed”,”Cross perimeter avoidance”,”Thin wall detection” on slicer application. Then follow filament manufacturer guidelines for material print setting. Faster print times may be achieved with a larger nozzle but this design and settings are intended for most common 3D printer configuration.
+If there is a flat bottom to the design always orient that to the print bed. To avoid layer gaps and stringing it is recommended that you print a single part with no other parts on the printer bed. 
+ If using a Taz 6 with the Moarstruder use the profile below and click the spirilize option in special modes.  If using a traditional 0.4 printer use the profiles below or these guidelines. Recommended print settings; 5 perimeters,5 top and 5 bottom layers @ 0.20mm layer height with a .040mm nozzle. If available use “Extra perimeters if needed”,”Cross perimeter avoidance”,”Thin wall detection” on slicer application. Then follow filament manufacturer guidelines for material print setting. Faster print times may be achieved with a larger nozzle but this design and settings are intended for most common 3D printer configuration.
 For ease of printing here are the print profiles for Cheetah TPU filament on the TAZ 6 with Moarstruder and the Prusa. More profiles and materials to come.
 
 <table>
@@ -111,7 +112,7 @@ For ease of printing here are the print profiles for Cheetah TPU filament on the
   <td>1.2</td>
   <td>Matterhackers Pro TPU</td>
   <td>Pro TPU Moar Vase Profile.curaprofile</td>
-  <td>In special modes click spiralize outer contour. Use Tune on the printer and increase Flow to 120 at beginning of print</td>
+  <td>In special modes click spiralize outer contour. Use Tune on the printer</td>
  </tr>
  <tr>
   <td>Prusa</td>
