@@ -14,7 +14,7 @@ The rigid configuration requires an added peel back weather-seal EDPM rubber (*n
  * FDM 3D Printer (direct drive preferred)
  * Scissors / Small cutters
  * Pliers
- * PliersRuler / Measuring tape (optional)
+ * Ruler / Measuring tape (optional)
  
 ### Materials Required
  * 3D printer filament (PLA, PETG, Ninjatek Cheetah TPU) “Housing & Accessories”
