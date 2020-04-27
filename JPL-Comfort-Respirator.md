@@ -35,22 +35,22 @@ seal”
 |Face Seal (optional for flexible housing)|1|Hand-cut|
 
 ### Build Steps
- 1. *Measure menton-sellion length*
+ 1. *Measure menton-sellion length*  
     Menton-sellion length (face length): The vertical distance from the tip of the chin to the deepest point of the nasal root depression between the eyes.
     ![figs/d2-f4.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f4.png)
- 2. *Choose the right housing STL according to size and mask configuration*
+ 2. *Choose the right housing STL according to size and mask configuration*  
     ![figs/d2-f5.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f5.png)
- 3. *3D Print the respirator housing*
+ 3. *3D Print the respirator housing*  
     The recommended material for the housing is Cheetah TPU, as this will allow housing to flex and form to the face maintaining a positive seal during facial movements. To avoid layer gaps and stringing, it is recommended that you print a single housing with no other parts on the printer bed. Recommended print settings; 5 perimeters, 5 top, and 5 bottom layers @ 0.20mm layer height with a .040mm nozzle to ensure proper body seal. If available, use “Extra perimeters if needed”,” Cross perimeter avoidance”, and “Thin wall detection” on slicer application. Then follow filament manufacturer guidelines for material print settings. Faster print times may be achieved with a larger nozzle but this design and settings are intended for most common 3D printer configuration.
-  4. *3D Print cartridge adapter and accessories*
+  4. *3D Print cartridge adapter and accessories*  
 The most recommended material for respirators accessories is PETG, this will give you the best mechanical advantages.
    ![figs/d2-f6.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f6.png) 
-  6. *Cut seals and headbands*
+  6. *Cut seals and headbands*  
 Use the 3D printed seal template to trace and cut the seals, you can fold the seal in half to cut the inner circle.
    ![figs/d2-f7.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f7.png) 
   Wrap elastic around the wearer's head without stretching it at nose level and cut two elastics of the same length, alternatively, you can measure out and cut one piece to approx. length of 22” and a second one to 18”, you can trim excess after a fit test if necessary.
    ![figs/d2-f8.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f8.png) 
-  7. *Respirator Assembly*
+  7. *Respirator Assembly*  
       * Gather all pieces
       * Install seals on both sides of the cartridge adapters
   ![figs/d2-f9.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f9.png)
