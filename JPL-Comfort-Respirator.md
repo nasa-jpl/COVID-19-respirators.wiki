@@ -2,13 +2,13 @@
 ## Overview
 <a href="https://github.com/nasa-jpl/COVID-19-respirators/tree/master/stl/design2-comfort/"><img src="https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/etc/download.png" width="40" height="40"/>Download STL files</a><br/>
 ![figs/d2-f1.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f1.png)
-Designed to be manufactured and assembled with little expertise and non-specialized equipment. Printable in two configurations rigid and flexible. All manufacturing materials are easily found at hardware or hobby shops. The chosen 3D printable materials include PLA, PETG and Ninjatek’s Cheetah (TPU) ; these are all common and easily printable filaments with most 3D printers. All assembly parts can be made of either but there are advantages for choosing the most recommended.
+Designed to be manufactured and assembled with little expertise and non-specialized equipment. Printable in two configurations rigid and flexible. Fabrication materials are easily found at hardware or hobby shops. The chosen 3D printable filaments include; PLA, PETG and Ninjatek’s Cheetah (TPU), these are all fairly common and easily printable filaments with most 3D printers. All assembly parts can be made of either but there are advantages for choosing the most recommended filament for each.
 
 ![figs/d2-f2.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f2.png)
 
 ## Respirator Overview
 ![figs/d2-f3.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f3.png)
-The rigid configuration requires an added peel back weatherseal EDPM rubber (*not shown*) that ensures a positive seal and wearer comfort. The flexible configuration can be configured with or without added seal edge for greater comfort and seal assurance during jaw movement.
+The rigid configuration requires an added peel back weather-seal EDPM rubber (*not shown*) that ensures a positive seal and wearer comfort. The flexible configuration can be configured with or without an added seal edge for greater comfort and seal assurance during jaw movement.
 
 ### Tools Required
  * FDM 3D Printer (direct drive preferred)
@@ -35,26 +35,26 @@ seal”
 |Face Seal (optional for flexible housing)|1|Hand-cut|
 
 ### Build Steps
- 1. *Measure mendon-sellion length*
-    Mendon-sellion length (face length): The vertical distance from the tip of the chin to the deepest point of the nasal root depression between the eyes.
+ 1. *Measure menton-sellion length*
+    Menton-sellion length (face length): The vertical distance from the tip of the chin to the deepest point of the nasal root depression between the eyes.
     ![figs/d2-f4.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f4.png)
  2. *Choose the right housing STL according to size and mask configuration*
     ![figs/d2-f5.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f5.png)
  3. *3D Print the respirator housing*
-    The recommended material for the housing is Cheetah TPU, as this will allow housing to flex and form to the face maintaining a positive seal during face movements. To avoid layer gaps and stringing, it is recommended that you print a single housing with no other parts on the printer bed. Recommended print settings; 5 perimeters, 5 top and 5 bottom layers @ 0.20mm layer height with a .040mm nozzle to ensure proper body seal. If available, use “Extra perimeters if needed”,”Cross perimeter avoidance”, and “Thin wall detection” on slicer application. Then follow filament manufacturer guidelines for material print settings. Faster print times may be achieved with a larger nozzle but this design and settings are intended for most common 3D printer configuration.
+    The recommended material for the housing is Cheetah TPU, as this will allow housing to flex and form to the face maintaining a positive seal during facial movements. To avoid layer gaps and stringing, it is recommended that you print a single housing with no other parts on the printer bed. Recommended print settings; 5 perimeters, 5 top, and 5 bottom layers @ 0.20mm layer height with a .040mm nozzle to ensure proper body seal. If available, use “Extra perimeters if needed”,” Cross perimeter avoidance”, and “Thin wall detection” on slicer application. Then follow filament manufacturer guidelines for material print settings. Faster print times may be achieved with a larger nozzle but this design and settings are intended for most common 3D printer configuration.
   4. *3D Print cartridge adapter and accessories*
 The most recommended material for respirators accessories is PETG, this will give you the best mechanical advantages.
    ![figs/d2-f6.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f6.png) 
   6. *Cut seals and headbands*
 Use the 3D printed seal template to trace and cut the seals, you can fold the seal in half to cut the inner circle.
    ![figs/d2-f7.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f7.png) 
-  Wrap elastic around the wearer's head without stretching it at nose level and cut two elastics of same length, alternatively you can measure out and cut one piece to approx. length of 22” and a second one to 18”, you can trim excess after a fit test if necessary.
+  Wrap elastic around the wearer's head without stretching it at nose level and cut two elastics of the same length, alternatively, you can measure out and cut one piece to approx. length of 22” and a second one to 18”, you can trim excess after a fit test if necessary.
    ![figs/d2-f8.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f8.png) 
   7. *Respirator Assembly*
       * Gather all pieces
       * Install seals on both sides of the cartridge adapters
   ![figs/d2-f9.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f9.png)
-      * Insert cartridge adapters to side ports and port seal to front port.
+      * Insert cartridge adapters to side ports and port seal to the front port.
   ![figs/d2-f10.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f10.png) 
       * Install adapter nuts, do not tighten.
   ![figs/d2-f11.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f11.png)
