@@ -2,7 +2,7 @@
 ## Overview:
 <a href="https://github.com/nasa-jpl/COVID-19-respirators/tree/master/stl/design3-conforming/"><img src="https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/etc/download.png" width="40" height="40"/>Download STL files</a><br/>
 Using flexible filament this design is focused on conforming to a wide range of faces and fast printing. This means fewer sizes are needed to comfortably seal to the range of human face dimensions.
-  ![figs/d3-f1.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/d3-f1.png)
+  ![figs/d3-f1.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d3-f1.png)
 
 This comes in two styles, Fast Vase and Low Profile Vase variations shown above. Each of these can use a single or double filter adapter shown below. Depending on size these prints range from 30 minutes with a 1.2 mm nozzle and up to 4.5 hours with a traditional 0.4 mm nozzle.
 ### Fast Vase Print Single Filter:
