@@ -1,6 +1,6 @@
 # 1. Design 1: JPL Performance Respirator
 ## Overview
-<a href="https://github.com/nasa-jpl/COVID-19-respirators/tree/master/stl/design1-performance/"><img src="https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/etc/download.png" width="40" height="40"/>Download STL files</a><br/>
+<a href="https://github.com/nasa-jpl/COVID-19-respirators/tree/master/design1-performance/STL_Files/"><img src="https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/etc/download.png" width="40" height="40"/>Download STL files</a><br/>
 ![Two configurations, custom detachachable filter cartridge and integrated filter cartridge, for version 6 of the performance respirator being worn by the designer.](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d1-f1.png)
 
 The performance respirator design attempts to mimic the face seal geometry of commercial half-face respirators, such as those from 3M, to provide the highest level of fit performance. This is achieved through the use of a two piece assembly that consists of both a flexible and rigid element. The rigid element provides effective attachment for external filter cartridges while the flexible element has an internal lip to provide a conformal seal against the user’s face. The design also allows the front rigid section to be exchanged for compatibility with a wide range of different filter configurations while preserving the face seal and mounting straps.
