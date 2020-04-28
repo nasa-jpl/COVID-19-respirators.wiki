@@ -35,7 +35,7 @@ The following subsections will describe the tools/equipment required, materials 
      * Additional information in the custom filter section.
 
 ## Components and Fabrication
-
+![figs/d1-f3.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d1-f3v2.png)
 The standard version compatible with stock filter cartridges consists of only 9 components. Below is a short description of each part with fabrication guidelines. Note, the integrated filter cartridge version follows the same process but swaps the filter cartridge adaptor for the integrated filter.
 
 ### Printed Parts
