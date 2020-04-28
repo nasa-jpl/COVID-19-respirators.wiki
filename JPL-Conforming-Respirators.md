@@ -5,6 +5,9 @@ Using flexible filament this design is focused on conforming to a wide range of 
   ![figs/d3-f1.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d3-f1.PNG)
 
 This comes in two styles, Fast Vase and Low Profile Vase variations shown below. Each of these can use a single or double filter adapter is shown below. Depending on size these prints range from 30 minutes with a 1.2 mm nozzle and up to 4.5 hours with a traditional 0.4 mm nozzle.
+
+![figs/d3-f1.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d3-f1.1.PNG)
+
 ### Fast Vase Print Single Filter:
   ![figs/d3-f12.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d3-f2.png)
 
@@ -33,7 +36,11 @@ This comes in two styles, Fast Vase and Low Profile Vase variations shown below.
 |Straps|1|Hand-cut|
 
 ## Directions:
-  1. If using existing files measure your menton-sellion (m) length. If you would like to design a custom fit take the measurements of your face per the illustration and fill in the table below.
+  1. If using existing files measure your menton-sellion (m) length. 
+
+![figs/d3-f1.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f4.png)
+
+If you would like to design a custom fit take the measurements of your face per the illustration and fill in the table below.
   <table>
   <tr>
     <td colspan="4">Choose units (mm preferred)</td>
@@ -89,7 +96,7 @@ Or modify cad appropriately:
 
 3. 3D Print respirator
 If there is a flat bottom to the design always orient that to the print bed. To avoid layer gaps and stringing it is recommended that you print a single part with no other parts on the printer bed. 
- If using a Taz 6 with the Moarstruder use the profile below and click the spirilize option in special modes.  If using a traditional 0.4 printer use the profiles below or these guidelines. Recommended print settings; 5 perimeters,5 top and 5 bottom layers @ 0.20mm layer height with a .040mm nozzle. If available use “Extra perimeters if needed”,”Cross perimeter avoidance”,”Thin wall detection” on slicer application. Then follow filament manufacturer guidelines for material print setting. Faster print times may be achieved with a larger nozzle but this design and settings are intended for most common 3D printer configuration.
+ If using a Taz 6 with the Moarstruder use the profile below and click the spirilize option in special modes.  If using a traditional 0.4 printer use the profiles below or these guidelines. Recommended print settings; 5 perimeters,5 top and 5 bottom layers @ 0.20mm layer height with a 0.40mm nozzle. If available use “Extra perimeters if needed”,”Cross perimeter avoidance”,”Thin wall detection” on slicer application. Then follow filament manufacturer guidelines for material print setting. Faster print times may be achieved with a larger nozzle but this design and settings are intended for most common 3D printer configuration.
 For ease of printing here are the print profiles for Cheetah TPU filament on the TAZ 6 with Moarstruder and the Prusa. More profiles and materials to come.
 
 <table>
@@ -150,27 +157,30 @@ For ease of printing here are the print profiles for Cheetah TPU filament on the
 These can be printed out of your favorite rigid filament.
 
 5. Cut seals and headbands
-Cut circular seals for your adaptor as shown: Foam or shelf liner material works well as a seal.
+Cut circular seals for your adapter as shown: Foam or shelf liner material works well as a seal.
 
-Foam or shelf liner material works well as a seal. This is available on Amazon or at your local home improvement store. A good technique is to cut out a slightly oversized square, fold two corners together then cut a half circle out of the doubled over material that is slightly larger than the printed outer diameter of the adapter. Fold the circle in half and repeat this operation slightly undersized to the inner ring diameter. Stretch the newly made seal over the inner ring and flatten. Modify if necessary.
+Foam or shelf liner material works well as a seal. This is available on Amazon or at your local home improvement store. A good technique is to cut out a slightly oversize square, fold two corners together then cut a half circle out of the doubled over material that is slightly larger than the printed outer diameter of the adapter. Fold the circle in half and repeat this operation slightly undersized to the inner ring diameter. Stretch the newly made seal over the inner ring and flatten. Modify if necessary.
 
-![figs/d3-f6.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d3-f6.png)
+![figs/d3-f6.PNG](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d3-f6.png)
 
 Cut sewing elastic and tie as shown:
 
 Measure a length of elastic one and a half times the circumference of your head and cut. Thread the elastic through the outer loops making a full closed loop as shown and tie the ends together.
 
-![figs/d3-f7.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d3-f7.png)
+![figs/d3-f7.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d3-f7.PNG)
 
 6. Assemble pieces and test:
 
 Align the small tooth on the adapter to face the top of the mask and press through the hole in the mask pushing until the adapter is flush to the mask face.
 
+![figs/d3-f8.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d3-f8.PNG)
+
 The pegs of the adapter only take the cartridge in one orientation, align the pieces as shown and twist to seal together.
 
-![figs/d3-f8.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d3-f8.png)
+![figs/d3-f8.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d3-f9.PNG)
 
 Place the bottom loop over your head and settle down on the back of your neck as shown. Place the mask on your face and pull elastic directly away from you until you feel a firm but not tight pull from the bottom loop. Move the top loop over your head until it rests securely as shown. If necessary tie a new knot to make the elastic loop shorter tightening the fit. Ensure as you breath in the mask tightens against your face and the incoming air only comes through the filter. Also make sure the air does not escape out the edges when you breath out. If air is transferring any way except through the filter try tightening the strap and/or reorienting the mask on your face. If this remains an issue try a different size.
 
+![figs/d3-f8.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d3-f10.PNG)
 
 <a href="#3-design-3-jpl-conforming-respirators"><img src="https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/etc/1024px-Go-top.svg.png" width="40" height="40"/>Return to Top</a>
