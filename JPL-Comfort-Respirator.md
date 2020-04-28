@@ -1,6 +1,6 @@
 # 2. Design 2: JPL Comfort Respirator
 ## Overview
-<a href="https://github.com/nasa-jpl/COVID-19-respirators/tree/master/stl/design2-comfort/"><img src="https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/etc/download.png" width="40" height="40"/>Download STL files</a><br/>
+<a href="https://github.com/nasa-jpl/COVID-19-respirators/tree/master/design2-comfort/STL_Files/"><img src="https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/etc/download.png" width="40" height="40"/>Download STL files</a><br/>
 ![figs/d2-f1.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f1.png)
 Designed to be manufactured and assembled with little expertise and non-specialized equipment. Printable in two configurations rigid and flexible. Fabrication materials are easily found at hardware or hobby shops. Chosen 3D printable filaments are; PLA, PETG and Ninjatek’s Cheetah (TPU), these are all fairly common and easily printable filaments with most 3D printers. All assembly parts can be made of either but there are advantages for choosing the most recommended filament for each.
 
