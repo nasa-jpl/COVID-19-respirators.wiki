@@ -41,11 +41,12 @@ The standard version compatible with stock filter cartridges consists of only 9 
 ### Printed Parts
  * 1x Flexible Face Seal - The flexible face seal should be printed first from a 95A TPU material in a size appropriate for the user.
      * Material - Shore 95A TPU (NinijaFlex Cheetah and Polymaker Flex have both been verified to work)
-     * Print Settings - 0.2 mm layer height, 2 perimeters, 0.45 mm line width
+     * Print Settings - 0.2 mm layer height, 2 perimeters, 0.48 mm line width
+         * Note the majority of the part should be printed with two walls.  If an intermittent third wall is present and causing excessive retractions/travel moves, increase the line width.
      * Notes - If calipers are available, measure the thickness of the front lip. This value can be used to select the appropriate rigid adaptor size.
  * 1x Rigid Adaptor Plate
      * Material - PLA or PETG
-     * Print Settings - 0.2 mm layer height, 3 perimeters, 0.45 mm line width, 10% infill
+     * Print Settings - 0.2 mm layer height, 3 perimeters, 0.48 mm line width, 10% infill
      * Notes - Multiple files are provided to allow for variation in print tolerances. The end
 designator indicates the size fihte slot used to mount
  * 4x Strap Adjustment Clips
