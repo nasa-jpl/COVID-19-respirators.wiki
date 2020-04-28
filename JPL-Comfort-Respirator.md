@@ -1,14 +1,25 @@
 # 2. Design 2: JPL Comfort Respirator
 ## Overview
 <a href="https://github.com/nasa-jpl/COVID-19-respirators/tree/master/design2-comfort/STL_Files/"><img src="https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/etc/download.png" width="40" height="40"/>Download STL files</a><br/>
-![figs/d2-f1.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f1.png)
-Designed to be manufactured and assembled with little expertise and non-specialized equipment. Printable in two configurations rigid and flexible. Fabrication materials are easily found at hardware or hobby shops. Chosen 3D printable filaments are; PLA, PETG and Ninjatek’s Cheetah (TPU), these are all fairly common and easily printable filaments with most 3D printers. All assembly parts can be made of either but there are advantages for choosing the most recommended filament for each.
+![](https://github.com/nasa-jpl/COVID-19-respirators/blob/master/figs/d2-f1.png)  
+Singleport on (left), Multiport on (right). 
+ 
+Designed to be manufactured and assembled with little expertise and non-specialized equipment. Can be configured to use application with a single port for moderate use or multiple ports for high activity use with support for additional filter cartridges and accessories such as a one-way exhaust valve.  
+  
+This design series can be printed with a rigid or flexible filament. 
+* Rigid material tested PLA and PETG 
+* Flexible material tested Shore 95A TPU (Ninjatek Cheetah)  
 
+These are all fairly common and easily printable filaments with most 3D printers. All assembly parts can be made of either but there are advantages for choosing the most recommended filament for each when possible. Any additional fabrication materials are easily found at local hardware or hobby shops. 
+
+![](https://github.com/nasa-jpl/COVID-19-respirators/blob/master/figs/d2-f1.1.png) 
+
+The rigid housing configuration requires an added peel back weather-seal EDPM rubber (*not shown*) to ensure a positive seal and wear comfort. The flexible housing configuration can be printed with or without an added seal edge, the added seal provides greater comfort and positive seal assurance during jaw movement.  
+
+Cleaning of this mask is possible by wiping down with disinfectant and disposable wipe. Mask with no added seal can me also washed under submersion of soapy water/disinfectant solution.
 ![figs/d2-f2.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f2.png)
-
 ## Respirator Overview
 ![figs/d2-f3.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f3.png)
-The rigid configuration requires an added peel back weather-seal EDPM rubber (*not shown*) that ensures a positive seal and wearer comfort. The flexible configuration can be configured with or without an added seal edge for greater comfort and seal assurance during jaw movement.
 
 ### Tools Required
  * FDM 3D Printer (direct drive preferred)
