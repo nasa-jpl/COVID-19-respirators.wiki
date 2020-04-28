@@ -69,4 +69,12 @@ Use the 3D printed seal template to trace and cut the seals, you can fold the se
       * Repeat this for all four strap mounts.
   ![figs/d2-f16.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f16.png)
 
+### Videos
+ * Journey: The JPL designer of the 3D printable COVID-19 Comfort Respirator describes the design journey.
+https://youtu.be/D9YwYZp7los 
+* Current design: The JPL designer of the 3D printable COVID-19 Comfort Respirator describes the preferred design.
+https://youtu.be/MyD2RiscfnQ 
+
+
+
 <a href="#2-design-2-jpl-comfort-respirator"><img src="https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/etc/1024px-Go-top.svg.png" width="40" height="40"/>Return to Top</a>
