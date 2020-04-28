@@ -31,8 +31,7 @@ The following subsections will describe the tools/equipment required, materials 
  * 3/16” Thick Foam or Equivalent - Used for the cartridge attachment point seal.
      * Compliant foam such as a contact shelf liner would work.
  * Filter Medium - An appropriate filter medium for use with the integrated filter.
-     * HEPA vacuum bag material (Kenmore brand) currently recommended.
- * Note, currently *not* NIOSH certified for medical use.
+     * HEPA vacuum bag material (Kenmore brand) currently tested. Note, currently *not* NIOSH certified for medical use.
      * Additional information in the custom filter section.
 
 ## Components and Fabrication
