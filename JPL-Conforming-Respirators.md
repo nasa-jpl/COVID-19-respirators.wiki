@@ -4,7 +4,7 @@
 Using flexible filament this design is focused on conforming to a wide range of faces and fast printing. This means fewer sizes are needed to comfortably seal to the range of human face dimensions.
   ![figs/d3-f1.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d3-f1.png)
 
-This comes in two styles, Fast Vase and Low Profile Vase variations shown above. Each of these can use a single or double filter adapter shown below. Depending on size these prints range from 30 minutes with a 1.2 mm nozzle and up to 4.5 hours with a traditional 0.4 mm nozzle.
+This comes in two styles, Fast Vase and Low Profile Vase variations shown below. Each of these can use a single or double filter adapter shown below. Depending on size these prints range from 30 minutes with a 1.2 mm nozzle and up to 4.5 hours with a traditional 0.4 mm nozzle.
 ### Fast Vase Print Single Filter:
   ![figs/d3-f12.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d3-f2.png)
 
@@ -151,12 +151,26 @@ These can be printed out of your favorite rigid filament.
 
 5. Cut seals and headbands
 Cut circular seals for your adaptor as shown: Foam or shelf liner material works well as a seal.
+
+Foam or shelf liner material works well as a seal. This is available on Amazon or at your local home improvement store. A good technique is to cut out a slightly oversized square, fold two corners together then cut a half circle out of the doubled over material that is slightly larger than the printed outer diameter of the adapter. Fold the circle in half and repeat this operation slightly undersized to the inner ring diameter. Stretch the newly made seal over the inner ring and flatten. Modify if necessary.
+
 ![figs/d3-f6.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d3-f6.png)
 
 Cut sewing elastic and tie as shown:
+
+Measure a length of elastic one and a half times the circumference of your head and cut. Thread the elastic through the outer loops making a full closed loop as shown and tie the ends together.
+
 ![figs/d3-f7.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d3-f7.png)
 
-6. Assemble pieces and test
+6. Assemble pieces and test:
+
+Align the small tooth on the adapter to face the top of the mask and press through the hole in the mask pushing until the adapter is flush to the mask face.
+
+The pegs of the adapter only take the cartridge in one orientation, align the pieces as shown and twist to seal together.
+
 ![figs/d3-f8.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d3-f8.png)
+
+Place the bottom loop over your head and settle down on the back of your neck as shown. Place the mask on your face and pull elastic directly away from you until you feel a firm but not tight pull from the bottom loop. Move the top loop over your head until it rests securely as shown. If necessary tie a new knot to make the elastic loop shorter tightening the fit. Ensure as you breath in the mask tightens against your face and the incoming air only comes through the filter. Also make sure the air does not escape out the edges when you breath out. If air is transferring any way except through the filter try tightening the strap and/or reorienting the mask on your face. If this remains an issue try a different size.
+
 
 <a href="#3-design-3-jpl-conforming-respirators"><img src="https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/etc/1024px-Go-top.svg.png" width="40" height="40"/>Return to Top</a>
