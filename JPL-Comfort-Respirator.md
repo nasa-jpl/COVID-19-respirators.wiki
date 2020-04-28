@@ -16,7 +16,7 @@ These are all fairly common and easily printable filaments with most 3D printers
 
 The rigid housing configuration requires an added peel back weather-seal EDPM rubber to ensure a positive seal and wear comfort. The flexible housing configuration can be printed with or without an added seal edge, the added seal provides greater comfort and positive seal assurance during jaw movement.  
 
-Cleaning of this mask is possible by wiping down with disinfectant and disposable wipe. Mask with no added seal can me also washed under submersion of soapy water/disinfectant solution.
+Cleaning of these masks is possible by wiping down with disinfectant and disposable wipe. Mask with no added seal can also be washed under submersion of soapy water/disinfectant solution.
 ![figs/d2-f2.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f2.png)
 ## Respirator Overview
 ![figs/d2-f3.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f3.png)
