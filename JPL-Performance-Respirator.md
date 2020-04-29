@@ -102,6 +102,7 @@ Once the required parts are printed, this is the basic assembly process (refer t
 * 04/29/2020
   * Added mask sizing chart.
   * Added additional print setting details for the TPU face seal.
+  * Added image for indicating recommended print orientation.
   * A number of formatting changes to improve readability.
 * 04/28/2020
   * Added quick specification summary table.
