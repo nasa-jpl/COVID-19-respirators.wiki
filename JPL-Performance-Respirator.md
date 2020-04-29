@@ -45,6 +45,9 @@ The standard version compatible with stock filter cartridges consists of only 9 
 ![figs/d1-f3.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d1-Mask_Sizing.png)
 
 ### Printed Parts
+
+![figs/d1-f3.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d1-Print_Orientation.png)
+
  * **1x Flexible Face Seal** - The flexible face seal should be printed first from a 95A TPU material in a size appropriate for the user.
      * **Material** - Shore 95A TPU (NinijaFlex Cheetah and Polymaker Flex have both been verified to work)
      * **Print Settings** - 0.2 mm layer height, 2 perimeters, 0.48 mm line width, and seam position "nearest". For other settings use default values for a flex a semi-flex material.
@@ -59,14 +62,17 @@ designator indicates the size the slot used to mount the flexible face seal. Sta
      * **Material** - PLA or PETG
      * **Print Settings** - Normal print settings.
      * **Notes** - None.
+ * **1x Integrated Filter (Option)** 
+     * **Material** - PLA or PETG
+     * **Print Settings** - 0.2 mm layer height, 3 perimeters, and 10% infill. For other settings use default values.
+     * **Notes** - Instructions for the integrated filter assembly are provided in the “Custom Filters” section. During assembly the integrated filter will simply take the place of the filter adaptor plate.
 
 ### Other:
  * **1x Filter Cartridge Seal** - Please reference designs respirator designs 2 & 3 for instructions on
 cutting the foam ring seals.
  *  **2x Straps** - Cut two strips to a length of 46 cm (18”). This can be increased or decreased
 based on user preference.
- * 1x Integrated Filter (Option) - Instructions for the integrated filter assembly are provided in the “Custom
-Filters” section. During assembly the integrated filter will simply take the place of the filter adaptor plate.
+
 
 General fabrication notes and tips are provided here and will be periodically updated based on user feedback.
 
