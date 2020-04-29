@@ -47,18 +47,18 @@ The standard version compatible with stock filter cartridges consists of only 9 
 ### Printed Parts
  * **1x Flexible Face Seal** - The flexible face seal should be printed first from a 95A TPU material in a size appropriate for the user.
      * **Material** - Shore 95A TPU (NinijaFlex Cheetah and Polymaker Flex have both been verified to work)
-     * **Print Settings** - 0.2 mm layer height, 2 perimeters, 0.48 mm line width, and seam position "nearest". Use manufacturer recommendations for print temperature.
+     * **Print Settings** - 0.2 mm layer height, 2 perimeters, 0.48 mm line width, and seam position "nearest". For other settings use default values for a flex a semi-flex material.
          * Note the majority of the part should be printed with two walls.  If an intermittent third wall is present and causing excessive retractions/travel moves, increase the line width.
      * **Notes** - If calipers are available, measure the thickness of the front lip. This value can be used to select the appropriate rigid adaptor size.
- * 1x Rigid Adaptor Plate
-     * Material - PLA or PETG
-     * Print Settings - 0.2 mm layer height, 3 perimeters, 0.48 mm line width, 10% infill
-     * Notes - Multiple files are provided to allow for variation in print tolerances. The end
-designator indicates the size fihte slot used to mount
- * 4x Strap Adjustment Clips
-     * Material - PLA or PETG
-     * Print Settings - Normal print settings.
-     * Notes - None.
+ * **1x Rigid Adaptor Plate**
+     * **Material** - PLA or PETG
+     * **Print Settings** - 0.2 mm layer height, 3 perimeters, and 10% infill. For other settings use default values.
+     * **Notes** - Multiple files are provided to allow for variation in print tolerances. For each file the end
+designator indicates the size the slot used to mount the flexible face seal. Start with the 850 version (0.85 mm) but use the larger or smaller slot size if the fit is tight or loose respectively.
+ * **4x Strap Adjustment Clips**
+     * **Material** - PLA or PETG
+     * **Print Settings** - Normal print settings.
+     * **Notes** - None.
 
 ### Other:
  * 1x Filter Cartridge Seal - Reference designs respirator designs 2 &3 for instructions on
@@ -78,7 +78,7 @@ Once the required parts are printed, this is the basic assembly process (refer t
 
  1. Prepare the flexible face seal section. Pull away any stringers and left from the printing process.
  2. Slot the top lip of the flexible face seal into the matching groove on the rigid filter cartridge adaptor plate or integrated filter cartridge. This connection is meant to be tight, and should not be loose as it seals the rigid element against the flex face seal.
-     a. If the connection is either too loose or tight reprint the rigid element with the corresponding smaller or larger slot size version respectively. Groove sizes of 0.8, 0.85, and 0.9 mm will be provided (0.85 mm is default). Different printers will vary in dimensional tolerance so this will have to be checked on a case by case basis.
+     a. If the connection is either too loose or tight reprint the rigid element with the corresponding smaller or larger slot size version respectively. Groove sizes of 0.8, 0.85, and 0.9 mm are provided (0.85 mm is default). Different printers will vary in dimensional tolerance so this will have to be checked on a case by case basis.
  3. Place the filter cartridge seal ring over the cartridge attachment point on the rigid front plate.
  4. Attached straps through the mount points on the flexible face seal using the strap clips to allow for length adjustment. Alternately the straps can simply be tied off.
  5. Attach filter cartridge if required.
