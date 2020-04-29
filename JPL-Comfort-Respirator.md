@@ -29,7 +29,7 @@ Use the table below to help you choose the right housing style for you.
 ### Tools Required
  * FDM 3D Printer (direct drive preferred)
  * Scissors / Small cutters
- * Pliers
+ * Pliers or 3D Printed tool
  * Ruler / Measuring tape (optional)
  
 ### Materials Required
