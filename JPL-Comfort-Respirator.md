@@ -52,10 +52,18 @@ seal”
 
 ### Build Steps
  1. *Measure menton-sellion length*  
-    Menton-sellion length (face length): The vertical distance from the tip of the chin to the deepest point of the nasal root depression between the eyes.
-    ![figs/d2-f4.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f4.png)
+    Menton-sellion length (face length): The vertical distance from the tip of the chin to the deepest point of the nasal root depression between the eyes.  
+![figs/d2-f4.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f4.png)
  2. *Choose the right housing STL according to size and mask configuration*  
-    ![figs/d2-f5.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f5.png)
+    
+| Menton-sellion Length|Rigid|Flexible with added seal|Flexible|
+|---|---|---|---|
+|10cm|ComfortRigid100|ComfortFlexPlus100|ComfortFlex100|
+|11cm|ComfortRigid110|ComfortFlexPlus110|ComfortFlex110|
+|12cm|ComfortRigid120|ComfortFlexPlus120|ComfortFlex120|
+|13cm|ComfortRigid130|ComfortFlexPlus130|ComfortFlex130|
+
+
  3. *3D Print the respirator housing*  
     The recommended material for the housing is Cheetah TPU, as this will allow housing to flex and form to the face maintaining a positive seal during facial movements. To avoid layer gaps and stringing, it is recommended that you print a single housing with no other parts on the printer bed. Recommended print settings; 5 perimeters, 5 top, and 5 bottom layers @ 0.20mm layer height with a .040mm nozzle to ensure proper body seal. If available, use “Extra perimeters if needed”,” Cross perimeter avoidance”, and “Thin wall detection” on slicer application. Then follow filament manufacturer guidelines for material print settings. Faster print times may be achieved with a larger nozzle but this design and settings are intended for most common 3D printer configuration.
   4. *3D Print cartridge adapter and accessories*  
