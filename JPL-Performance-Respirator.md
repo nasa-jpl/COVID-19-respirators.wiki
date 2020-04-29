@@ -61,14 +61,14 @@ designator indicates the size the slot used to mount the flexible face seal. Sta
      * **Notes** - None.
 
 ### Other:
- * 1x Filter Cartridge Seal - Reference designs respirator designs 2 &3 for instructions on
+ * **1x Filter Cartridge Seal** - Please reference designs respirator designs 2 & 3 for instructions on
 cutting the foam ring seals.
- *  2x Straps - Cut two strips to a length of 46 cm (18”). This can be increased or decreased
+ *  **2x Straps** - Cut two strips to a length of 46 cm (18”). This can be increased or decreased
 based on user preference.
- * 1x Integrated Filter (Option) - Instructions for the filter assembly are provided in the “Custom
-Filters” section.
+ * 1x Integrated Filter (Option) - Instructions for the integrated filter assembly are provided in the “Custom
+Filters” section. During assembly the integrated filter will simply take the place of the filter adaptor plate.
 
-General fabrication notes and tips will be provided here and periodically updated based on user comments and questions.
+General fabrication notes and tips are provided here and will be periodically updated based on user feedback.
 
  * *PLA is very easy to print but has a low softening temperature and is susceptible to warping at elevated temperatures (such as in the hot interior of a parked vehicle during the summer). If you expect that respirator may be stored in a location where the temperature can exceed 100 oF, the use of PETG is recommended.*
 
@@ -77,7 +77,7 @@ General fabrication notes and tips will be provided here and periodically update
 Once the required parts are printed, this is the basic assembly process (refer to pictures below):
 
  1. Prepare the flexible face seal section. Pull away any stringers and left from the printing process.
- 2. Slot the top lip of the flexible face seal into the matching groove on the rigid filter cartridge adaptor plate or integrated filter cartridge. This connection is meant to be tight, and should not be loose as it seals the rigid element against the flex face seal.
+ 2. Slot the top lip of the flexible face seal into the matching groove on the rigid filter cartridge adaptor plate or integrated filter cartridge. This connection is meant to be snug as it seals the rigid element against the flex face seal.
      a. If the connection is either too loose or tight reprint the rigid element with the corresponding smaller or larger slot size version respectively. Groove sizes of 0.8, 0.85, and 0.9 mm are provided (0.85 mm is default). Different printers will vary in dimensional tolerance so this will have to be checked on a case by case basis.
  3. Place the filter cartridge seal ring over the cartridge attachment point on the rigid front plate.
  4. Attached straps through the mount points on the flexible face seal using the strap clips to allow for length adjustment. Alternately the straps can simply be tied off.
