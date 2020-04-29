@@ -18,7 +18,7 @@ The rigid housing configuration requires an added peel back weather-seal EDPM ru
 
 Cleaning of these masks is possible by wiping down with disinfectant and disposable wipe. Mask with no added seal can also be washed under submersion of soapy water/disinfectant solution.
 
-Use the table below to help you pick the right housing style for you.
+Use the table below to help you choose the right housing style for you.
 
 ![](https://github.com/nasa-jpl/COVID-19-respirators/blob/master/figs/d2-table.png)
 
