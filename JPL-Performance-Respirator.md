@@ -106,4 +106,5 @@ Once the required parts are printed, this is the basic assembly process (refer t
   * A number of formatting changes to improve readability.
 * 04/28/2020
   * Added quick specification summary table.
-  * Added a changelog.
+  * Made a number of text corrections throughout document.
+  * Added changelog.
