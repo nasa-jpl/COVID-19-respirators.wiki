@@ -41,6 +41,9 @@ The following subsections will describe the tools/equipment required, materials 
 ![figs/d1-f3.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d1-f3v2.png)
 The standard version compatible with stock filter cartridges consists of only 9 components. Below is a short description of each part with fabrication guidelines. Note, the integrated filter cartridge version follows the same process but swaps the filter cartridge adaptor for the integrated filter.
 
+### Mask Size Selection
+![figs/d1-f3.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d1-Mask_Sizing.png)
+
 ### Printed Parts
  * 1x Flexible Face Seal - The flexible face seal should be printed first from a 95A TPU material in a size appropriate for the user.
      * Material - Shore 95A TPU (NinijaFlex Cheetah and Polymaker Flex have both been verified to work)
