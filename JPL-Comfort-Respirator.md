@@ -7,8 +7,8 @@ Singleport on (left), Multiport on (right).
 Designed to be manufactured and assembled with little expertise and non-specialized equipment. Can be configured to use application with a single port for moderate use or multiple ports for high activity use with support for additional filter cartridges and accessories such as a one-way exhaust valve.  
   
 This design series can be printed with a rigid or flexible filament. 
-* Rigid material tested PLA and PETG 
-* Flexible material tested Shore 95A TPU (Ninjatek Cheetah)  
+* Rigid material PLA and PETG 
+* Flexible material Shore 95A TPU (Ninjatek Cheetah tested)  
 
 These are all fairly common and easily printable filaments with most 3D printers. All assembly parts can be made of either but there are advantages for choosing the most recommended filament for each when possible. Any additional fabrication materials are easily found at local hardware or hobby shops. 
 
