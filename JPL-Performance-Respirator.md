@@ -1,7 +1,7 @@
 # 1. Design 1: JPL Performance Respirator
 ## Overview
 <a href="https://github.com/nasa-jpl/COVID-19-respirators/tree/master/design1-performance/STL_Files/"><img src="https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/etc/download.png" width="40" height="40"/>Download STL files</a><br/>
-![Two configurations, custom detachachable filter cartridge and integrated filter cartridge, for version 6 of the performance respirator being worn by the designer.](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d1-f1.png)
+![Two configurations, custom detachable filter cartridge and integrated filter cartridge, for version 6 of the performance respirator being worn by the designer.](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d1-f1.png)
 
 Quick Specifications:
 ![d1-f2.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d1-Overview_Table.png)
@@ -57,7 +57,7 @@ The standard version compatible with stock filter cartridges consists of only 9 
      * **Material** - PLA or PETG
      * **Print Settings** - 0.2 mm layer height, 3 perimeters, and 10% infill. For other settings use default values.
      * **Notes** - Multiple files are provided to allow for variation in print tolerances. For each file the end
-designator indicates the size the slot used to mount the flexible face seal. Start with the 850 version (0.85 mm) but use the larger or smaller slot size if the fit is tight or loose respectively.
+designator indicates the size the slot used to interface with the flexible face seal. Start with the 850 version (0.85 mm) but use the larger or smaller slot size if the fit is tight or loose respectively.
  * **4x Strap Adjustment Clips**
      * **Material** - PLA or PETG
      * **Print Settings** - Normal print settings.
@@ -103,6 +103,7 @@ Once the required parts are printed, this is the basic assembly process (refer t
   * Added mask sizing chart.
   * Added additional print setting details for the TPU face seal.
   * Added image for indicating recommended print orientation.
+  * Made a number of text corrections throughout document.
   * A number of formatting changes to improve readability.
 * 04/28/2020
   * Added quick specification summary table.
