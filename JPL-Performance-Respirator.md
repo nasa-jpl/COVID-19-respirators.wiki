@@ -31,7 +31,7 @@ The following subsections will describe the tools/equipment required, materials 
  * Shore 95A TPU Filament  - Used for flexible face seal.
      * Ninjaflex Cheetah and Polymaker Flex have been tested.
  * 3/8 “ Elastic Banding (36” Length) - Standard elastic banding for sewing is sufficient.
- * 3/16” Thick Foam or Equivalent - Used for the cartridge attachment point seal.
+ * 3/32” Thick Foam or Equivalent - Used for the cartridge attachment point seal.
      * Compliant foam such as a contact shelf liner would work.
  * Filter Medium - An appropriate filter medium for use with the integrated filter.
      * HEPA vacuum bag material (Kenmore brand) currently tested. Note, currently *not* NIOSH certified for medical use.
@@ -99,6 +99,8 @@ Once the required parts are printed, this is the basic assembly process (refer t
 <a href="#1-design-1-jpl-performance-respirator"><img src="https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/etc/1024px-Go-top.svg.png" width="40" height="40"/>Return to Top</a>
 
 ## Change Log
+8 04/30/2020
+  * Corrected foam seal thickness to 3/32".
 * 04/29/2020
   * Added mask sizing chart.
   * Added additional print setting details for the TPU face seal.
