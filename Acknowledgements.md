@@ -1,7 +1,7 @@
 # 9. Acknowledgements
 The research was carried out at the Jet Propulsion Laboratory, California Institute of Technology, under a contract with the National Aeronautics and Space Administration.
 
-JPL Team: Tom Soderstrom (Project Leader), Don Ruffatto (Designer and Tester), Eric Contreras (Designer), 
+**JPL Team:** Tom Soderstrom (Project Leader), Don Ruffatto (Designer and Tester), Eric Contreras (Designer), 
 Kalind Carpenter (Designer), Doug Hofmann (SME), Chris Mattmann (Open Source),
 Yazmin Melo (Safety), Randi Levin (Idea Originator and Sponsor)
 
