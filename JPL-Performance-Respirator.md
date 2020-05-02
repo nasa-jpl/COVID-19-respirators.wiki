@@ -99,6 +99,8 @@ Once the required parts are printed, this is the basic assembly process (refer t
 <a href="#1-design-1-jpl-performance-respirator"><img src="https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/etc/1024px-Go-top.svg.png" width="40" height="40"/>Return to Top</a>
 
 ## Change Log
+* 05/01/2020
+  * Uploaded revised face seals files (now v9). Improved printablily to increase print speed and reduce stringing.
 * 04/30/2020
   * Corrected foam seal thickness to 3/32".
 * 04/29/2020
