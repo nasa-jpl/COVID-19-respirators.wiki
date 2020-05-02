@@ -48,6 +48,10 @@ Cartridge assembly follows the same process as the 3M compatible cartridge. A co
 * How to build a custom filters for 3D printable respirators for COVID-19 by JPL
 https://youtu.be/ugFoYJdeRmY 
 
+## Change Log
+* 05/01/2020
+  * Added stl files for a large version of the integrated filter design. The large version has 46% more filter surface area (144 cm2) and a thin resonator plate on the filter cover to reduce the muffling effect when speaking.
 
 <a href="#4-design-4-custom-filters-to-fit-the-respirators"><img src="https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/etc/1024px-Go-top.svg.png" width="40" height="40"/>Return to Top</a>
+
 
