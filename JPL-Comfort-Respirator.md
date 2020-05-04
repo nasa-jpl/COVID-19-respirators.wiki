@@ -4,7 +4,7 @@
 ![](https://github.com/nasa-jpl/COVID-19-respirators/blob/master/figs/d2-f1.png)  
 Singleport on (left), Multiport on (right). 
  
-Designed to be manufactured and assembled with little expertise and non-specialized equipment. Can be configured to use application with a single port for moderate use or multiple ports for high activity use with support for additional filter cartridges and accessories such as a one-way exhaust valve.  
+Designed to meet a high comfort factor for extended time use and safe fit seal the JPL Comfort 3D printable respirator can be manufactured and assembled with little expertise and with most typical consumer 3D printers. Modular design allows for intended use adaptability such as single or double cartridge filters for low to high physical activity and support accessories such as a one-way exhaust valve.
   
 This design series can be printed with a rigid or flexible filament. 
 * Rigid material PLA and PETG 
@@ -24,7 +24,8 @@ Use the table below to help you choose the right housing style for you.
 
 ![figs/d2-f2.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f2.png)
 ## Respirator Overview
-![figs/d2-f3.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f3.png)
+![figs/d2-f3.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f3.png)  
+![figs/d2-f3.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f3.1.png)
 
 ### Tools Required
  * FDM 3D Printer (direct drive preferred)
@@ -40,15 +41,15 @@ Use the table below to help you choose the right housing style for you.
 seal”
 
 ### Bill of Materials
-| Component|Qty|Manufacturing method|
-|---|---|---|
-|Housing |1|3D printed|
-|Cartridge Adapter|2|3D printed|
-|Adapter Nut|3|3D printed|
-|Port Seal|1|3D printed|
-|Component Seal|4|Hand-cut|
-|Headbands|2|Hand-cut|
-|Face Seal (optional for flexible housing)|1|Hand-cut|
+| Component|MultiPort Qty|SinglPort Qty|Manufacturing method|
+|---|---|---|---|
+|Housing |1|1|3D printed|
+|Cartridge Adapter|2|1|3D printed|
+|Adapter Nut|3|1|3D printed|
+|Port Seal|1|0|3D printed|
+|Component Seal|4|2|Hand-cut|
+|Headbands|2|2|Hand-cut|
+|Face Seal (optional for flexible housing)|1|1|Hand-cut|
 
 ### Build Steps
  1. *Measure menton-sellion length*  
