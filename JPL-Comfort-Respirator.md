@@ -69,16 +69,19 @@ seal”
     The recommended material for the housing is shore 95A TPU (Ninjatek Cheetah or similar), as this will allow housing to flex and form to the face maintaining a positive seal during facial movements. To avoid layer gaps and strings, it is recommended that you print a single housing with no other parts on the printer bed. Recommended print settings; 4 perimeters, 5 top, and 5 bottom layers @ 0.20mm layer height with a .40mm nozzle to ensure proper shell seal. If available, use "avoid crossing perimeters" and disable "detect thin walls" to ensure uninterrupted layer prints that may cause stringing or shell gaps. Then follow filament manufacturer guidelines for material print settings. Faster print times may be achieved with a larger nozzle but this design and settings are intended for most common 3D printer configuration.  
 
 Print inspection: take a look at your print and make sure there isn't any visible hole, gaps or open layer seems. If so check your print settings it may take a higher flow rate to eliminate any gaps or leaks. 
+
   4. *3D Print cartridge adapter and accessories*  
 Recommended material for respirators accessories is PETG, this will give you the best mechanical advantages and better heat resistance than PLA, but PLA will do the job and print a bit faster.  
 
 Print inspection: take a look at your print and make sure there isn't any visible hole, gaps or open layer seems. If so check your print settings it may take a higher flow rate to eliminate any gaps or leaks. 
    ![figs/d2-f6.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f6.png) 
+
   6. *Cut seals and headbands*  
 Use the 3D printed seal template to trace and cut the seals, you can fold the seal in half to cut the inner circle.
    ![figs/d2-f7.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f7.png) 
   Wrap elastic around the wearer's head without stretching it at nose level and cut two elastics of the same length, alternatively, you can measure out and cut two pieces around 22", headbands can be trimmed after a fit test if necessary.
    ![figs/d2-f8.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f8.png) 
+
   7. *Respirator Assembly*  
       * Gather all pieces
       * Install seals on both sides of the cartridge adapters
