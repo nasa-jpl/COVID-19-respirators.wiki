@@ -184,4 +184,10 @@ Place the bottom loop over your head and settle down on the back of your neck as
 
 ![figs/d3-f10.PNG](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d3-f10.PNG)
 
+
+### Videos
+* **Design:** The JPL designer of the 3D printable COVID-19 Conforming Respirator describes the design and the journey that led to the current design.
+https://youtu.be/HgvieKNDlfU
+
+
 <a href="#3-design-3-jpl-conforming-respirators"><img src="https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/etc/1024px-Go-top.svg.png" width="40" height="40"/>Return to Top</a>
