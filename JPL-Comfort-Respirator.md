@@ -72,9 +72,9 @@ Print inspection: take a look at your print and make sure there isn't any visibl
 
   4. *3D Print cartridge adapter and accessories*  
 Recommended material for respirators accessories is PETG, this will give you the best mechanical advantages and better heat resistance than PLA, but PLA will do the job and print a bit faster.  
-
-Print inspection: take a look at your print and make sure there isn't any visible hole, gaps or open layer seems. If so check your print settings it may take a higher flow rate to eliminate any gaps or leaks. 
+ 
    ![figs/d2-f6.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f6.png) 
+Print inspection: take a look at your print and make sure there isn't any visible hole, gaps or open layer seems. If so check your print settings it may take a higher flow rate to eliminate any gaps or leaks.  
 
   6. *Cut seals and headbands*  
 Use the 3D printed seal template to trace and cut the seals, you can fold the seal in half to cut the inner circle.
