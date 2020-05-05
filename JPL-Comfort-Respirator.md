@@ -105,7 +105,7 @@ Use the 3D printed seal template to trace and cut the seals, you can fold the se
 
 ### Videos
  * Journey: The JPL designer of the 3D printable COVID-19 Comfort Respirator describes the design journey.
-https://youtu.be/D9YwYZp7los 
+https://youtu.be/xbSG0fTuR1E
 * Current design: The JPL designer of the 3D printable COVID-19 Comfort Respirator describes the preferred design.
  https://youtu.be/vaxoGQcy00Y 
 
