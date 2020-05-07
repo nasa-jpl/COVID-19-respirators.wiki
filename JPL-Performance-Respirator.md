@@ -100,7 +100,7 @@ Once the required parts are printed, this is the basic assembly process (refer t
 
 ## Change Log
 * 05/01/2020
-  * Uploaded revised face seals files (now v9). Improved printability, reduced overall print time, and reduced potential for unwanted stringing.
+  * Uploaded revised face seal files (now v9). Improved printability, reduced overall print time, and reduced potential for unwanted stringing.
 * 04/30/2020
   * Corrected foam seal thickness to 3/32".
 * 04/29/2020
