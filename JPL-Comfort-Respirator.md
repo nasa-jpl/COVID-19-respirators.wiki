@@ -101,7 +101,13 @@ Use the 3D printed seal template to trace and cut the seals, you can fold the se
   ![figs/d2-f15.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f15.png)  
   ![figs/d2-f16.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f16.png)
       * Insert the other end to the strap mount directly across from each other. Repeat zig-zag insertion. 
-  ![figs/d2-f16.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f17.png)
+  ![figs/d2-f16.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d2-f17.png)  
+
+
+
+### For filter cartridge information view the design 4 page:  
+https://github.com/nasa-jpl/COVID-19-respirators/wiki/Custom-Filters-to-fit-the-respirators
+
 
 ### Videos
  * Journey: The JPL designer of the 3D printable COVID-19 Comfort Respirator describes the design journey.
