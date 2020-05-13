@@ -1,6 +1,6 @@
 # 4. Design 4: Custom Filters to fit the respirators
 ## Overview:
-<a href="https://github.com/nasa-jpl/COVID-19-respirators/tree/master/design4-filters/STL_Files/"><img src="https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/etc/download.png" width="40" height="40"/>Download STL files</a><br/>
+<a href="https://github.com/nasa-jpl/COVID-19-respirators/tree/master/design4-filters/STL_Files/"><img src="https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/etc/download.png" width="40" height="40"/>Download STL files</a><br/> 
 Because there is a critical shortage of commercial respirator filters, the JPL team designed, built, and tested custom filters with the respirators. This section describes how to build those.
 
 The filter media can either be Commercial Off The Shelf (COTS) filter cartridges, like the P100 filter, or they can be home-built filters that either use cut up N95 masks or HEPA filter material. We have been testing the performance of different HEPA filters from hardware stores to demonstrate how well they filter out particles. Additionally, it was found during testing that flat filter material implementation did not provide sufficient filter surface area causing high breathing resistance and reducing filter effectiveness. Consequently the custom filter cartridges described here utilize a pleated filter material design to significantly increase the filter surface area to make it easier to breathe.
@@ -44,13 +44,34 @@ Cartridge assembly follows the same process as the 3M compatible cartridge. A co
  3. Attach cover and fixture in place with four #6 flat head screws.
   ![figs/d4-f3.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d4-f3.png)
 
+***
+# Snap Filters  
+<a href="https://github.com/nasa-jpl/COVID-19-respirators/tree/master/design4-filters/STL_Files/"><img src="https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/etc/download.png" width="40" height="40"/>Download STL files</a><br/>  
+![figs/SnapOverview.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/SnapOverview.png)  
+
+Snap Filters have self-locking features that do not require any additional hardware for assembly. Just insert the filter media of your choice (.025"-.035" working thickness) and Snap... lock the seal. Body assembly is more robust to retain its mechanical locking properties and because of this, it may have a longer print time than screw shut type filters.  
+
+![figs/SnapTypes.PNG](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/SnapTypes.PNG) 
+
+Configurations available for this series are:
+* Dual Small Commercial Fit- For use with dual side filter mask configurations  
+* Single Large Commercial Fit- For use with single front mask configurations  
+* Custom Integrated- For use with masks with integrated filter lip  
+
+Locking lip can be configured with full solid splatter cover or open cover you can slip a flat layer of filter material to protect filters from spattering while minimizing sound blockage. 
+   
+
 ### Videos
-* How to build a custom filters for 3D printable respirators for COVID-19 by JPL
- https://youtu.be/UdP1p1IGMOU 
+* How to assemble a snap filter for 3D printable respirators for COVID-19 by JPL
+ https://youtu.be/1vwm6cVOomg
 
 ## Change Log
 * 05/01/2020
   * Added stl files for a large version of the integrated filter design. The large version has 46% more filter surface area (144 cm2) and a thin resonator plate on the filter cover to reduce the muffling effect when speaking.
+* 5/12/2020
+  *Added Snap Filters 
+
+
 
 <a href="#4-design-4-custom-filters-to-fit-the-respirators"><img src="https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/etc/1024px-Go-top.svg.png" width="40" height="40"/>Return to Top</a>
 
