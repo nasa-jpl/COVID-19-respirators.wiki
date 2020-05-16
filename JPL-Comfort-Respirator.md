@@ -110,11 +110,11 @@ https://github.com/nasa-jpl/COVID-19-respirators/wiki/Custom-Filters-to-fit-the-
 
 
 ### Videos
- * Journey: The JPL designer of the 3D printable COVID-19 Comfort Respirator describes the design journey.
+ * **Journey:** The JPL designer of the 3D printable COVID-19 Comfort Respirator describes the design journey.
 https://youtu.be/D9YwYZp7los
-* Current design: The JPL designer of the 3D printable COVID-19 Comfort Respirator describes the preferred design.
+* **Current design:** The JPL designer of the 3D printable COVID-19 Comfort Respirator describes the preferred design.
  https://youtu.be/MyD2RiscfnQ 
-* Filter Assembly Video: https://youtu.be/1vwm6cVOomg
+* **Filter Assembly Video:** https://youtu.be/1vwm6cVOomg
 
 
 
