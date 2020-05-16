@@ -96,6 +96,12 @@ Once the required parts are printed, this is the basic assembly process (refer t
 ![figs/d1-f6.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d1-f6.png)
 ![figs/d1-f7.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/d1-f7.png)
 
+### Videos
+* **Design explained:** The Comfort Respirator designer gives a tutorial about the design and how to make the respirator.
+https://youtu.be/cCuwTTd6JnU
+* **You can hear me now:** The JPL designer of the 3D printable COVID-19 Comfort Respirator describes the design of how you can now hear someone speak who is wearing the respirator.
+https://youtu.be/Oa1V1hawjeE
+
 <a href="#1-design-1-jpl-performance-respirator"><img src="https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/etc/1024px-Go-top.svg.png" width="40" height="40"/>Return to Top</a>
 
 ## Change Log
