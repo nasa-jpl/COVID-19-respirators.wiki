@@ -66,10 +66,13 @@ Locking lip can be configured with full solid splatter cover or open cover you c
  https://youtu.be/1vwm6cVOomg
 
 ## Change Log
+* 5/18/2020
+  * Added an updated integrated filter ("stl_Resp_Peform-Integrated_Filter_L_Cover-Res") cover with a thin resonator plate that reduces the muffling effect and improves speech clarity.
+* 5/12/2020
+  * Added Snap Filters 
 * 05/01/2020
   * Added stl files for a large version of the integrated filter design. The large version has 46% more filter surface area (144 cm2) and a thin resonator plate on the filter cover to reduce the muffling effect when speaking.
-* 5/12/2020
-  *Added Snap Filters 
+
 
 
 
