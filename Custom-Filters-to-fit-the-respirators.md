@@ -58,9 +58,12 @@ Snap Filters have self-locking features that do not require any additional hardw
 ![figs/SnapMoldels.png](https://raw.githubusercontent.com/nasa-jpl/COVID-19-respirators/master/figs/SnapModels.png) 
 
 Configurations available for this series are:
-* Dual Small Commercial Fit- For use with dual side filter mask configurations. Effective filtration area 140cm2 each. 
-* Single Large Commercial Fit- For use with single front mask configurations. Effective filtration area 220cm2.
-* Custom Integrated- For use with masks with integrated filter lip. Effective filtration area 220cm2.
+* Dual Small Commercial Fit- For use with dual side filter mask configurations. 
+    Effective filtration area 140cm2 each. 
+* Single Large Commercial Fit- For use with single front mask configurations. 
+    Effective filtration area 220cm2.
+* Custom Integrated- For use with masks with integrated filter lip. 
+    Effective filtration area 220cm2.
 
 Locking lip can be configured with full solid splatter cover or open cover you can slip a flat layer of filter material to protect filters from spattering while minimizing sound blockage. 
    
