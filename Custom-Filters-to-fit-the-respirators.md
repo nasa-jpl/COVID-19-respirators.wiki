@@ -51,7 +51,7 @@ Cartridge assembly follows the same process as the 3M compatible cartridge. A co
  
 New louver cover reduces sound blockage and eliminates the need for a locking lid reducing print time.  
 
-Snap Filters have self-locking features that do not require any additional hardware for assembly. Just insert the filter media of your choice (.025"-.035" working thickness) and Snap... lock the seal. The body assembly is more robust to retain its mechanical locking properties and because of this, it may have a longer print time than screw shut type filters.  
+Snap Filters have self-locking features that do not require any additional hardware for assembly. Just insert the filter media of your choice (.025"-.035" working thickness) and Snap... lock the seal. The body assembly is more robust to retain its mechanical locking properties and because of this, it may have a longer print time than screw shut type filters. Check out the video link on the bottom of the page for assembly instructions. 
 
 
  
@@ -65,9 +65,43 @@ Configurations available for this series are:
 * Custom Integrated- For use with masks with integrated filter lip.   
     Effective filtration area 220cm2.
 
-Locking lip can be configured with full solid splatter cover or open cover you can slip a flat layer of filter material to protect filters from spattering while minimizing sound blockage. 
-   
+Locking lip can be configured with full solid splatter cover or open cover you can slip a flat layer of filter material to protect filters from spattering while minimizing sound blockage.  
 
+**Part list and STL file name for each configuration:**
+
+* **Dual Small**
+  * SnapSmallFilterHousing  
+  * SnapSmallFilterLockingLid  
+  * SnapSmallFilterRetainer  
+  
+* **Single Large**
+  * SnapLargeFilterHousing  
+  * SnapLargeFilterLockingLid  
+  * SnapLargeFilterRetainer  
+
+* **Integrated**
+  * SnapIntegratedFilterHousing  
+  * SnapIntegratedFilterRetainer
+  * SnapIntegratedLockingLid  
+  * SnapIntegratedMaskLock  
+  * SnapIntegretedLockingLidOpen (Replaces: SnapIntegratedLockingLid eliminates sound obstruction but exposes filter media)  
+  * SnapIntegratedLockingLidDimondLayout  (Replaces: SnapIntegratedLockingLid for diamond layout.)
+  * SnapIntegratedLockingLidDimondLayoutOpen (Replaces: SnapIntegratedLockingLid eliminates sound obstruction but exposes filter media for diamond layout.)  
+
+* **Louver Small**
+  * SnapLouverSmallFilterHousing  
+  * SnapLouverSmallFilterRetainerWithLock  
+
+* **Louver Large**
+  * SnapLouverLargeFilterHousing  
+  * SnapLouverLargeFilterRetainerWithLock  
+
+* **Louver Integrated**
+  * SnapLouverIntegratedFilterHousing  
+  * SnapLouverIntegratedFilterRetainerWithLock  
+  * SnapLouverIntegratedMaskLock  
+  * SnapLouverIntegratedFilterHousingDiamondLayout (Replaces: SnapLouverIntegratedFilterHousing  for diamond layout.)
+ 
 ### Videos
 * How to assemble a snap filter for 3D printable respirators for COVID-19 by JPL
  https://youtu.be/1vwm6cVOomg
